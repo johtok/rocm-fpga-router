@@ -1,0 +1,57 @@
+{
+  "total_tiles": 13440,
+  "int_tiles": 3200,
+  "tileconn_entries": 670,
+  "total_inter_tile_wires": 99248,
+  "int_inter_tile_wires": 5360,
+  "top_tile_types": [
+    [
+      "PCIE_NULL",
+      3095
+    ],
+    [
+      "INT_L",
+      1600
+    ],
+    [
+      "INT_R",
+      1600
+    ],
+    [
+      "NULL",
+      1072
+    ],
+    [
+      "CLBLM_R",
+      900
+    ],
+    [
+      "VBRK",
+      900
+    ],
+    [
+      "CLBLM_L",
+      600
+    ],
+    [
+      "INT_FEEDTHRU_2",
+      600
+    ],
+    [
+      "INT_FEEDTHRU_1",
+      500
+    ],
+    [
+      "CLBLL_L",
+      400
+    ],
+    [
+      "CLBLL_R",
+      300
+    ],
+    [
+      "INT_INTERFACE_L",
+      300
+    ]
+  ]
+}
