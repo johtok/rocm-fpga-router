@@ -1,0 +1,94 @@
+{
+  "segbits_int_l.db": {
+    "wires": 344,
+    "pip_edges": 3636,
+    "top_mux_fanin": [
+      [
+        "BYP_ALT0",
+        24
+      ],
+      [
+        "BYP_ALT1",
+        24
+      ],
+      [
+        "BYP_ALT2",
+        24
+      ],
+      [
+        "BYP_ALT3",
+        24
+      ],
+      [
+        "BYP_ALT4",
+        24
+      ],
+      [
+        "BYP_ALT5",
+        24
+      ],
+      [
+        "BYP_ALT6",
+        24
+      ],
+      [
+        "BYP_ALT7",
+        24
+      ],
+      [
+        "FAN_ALT0",
+        24
+      ],
+      [
+        "FAN_ALT1",
+        24
+      ]
+    ]
+  },
+  "segbits_int_r.db": {
+    "wires": 344,
+    "pip_edges": 3636,
+    "top_mux_fanin": [
+      [
+        "BYP_ALT0",
+        24
+      ],
+      [
+        "BYP_ALT1",
+        24
+      ],
+      [
+        "BYP_ALT2",
+        24
+      ],
+      [
+        "BYP_ALT3",
+        24
+      ],
+      [
+        "BYP_ALT4",
+        24
+      ],
+      [
+        "BYP_ALT5",
+        24
+      ],
+      [
+        "BYP_ALT6",
+        24
+      ],
+      [
+        "BYP_ALT7",
+        24
+      ],
+      [
+        "FAN_ALT0",
+        24
+      ],
+      [
+        "FAN_ALT1",
+        24
+      ]
+    ]
+  }
+}
